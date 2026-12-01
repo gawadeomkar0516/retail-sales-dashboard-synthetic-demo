@@ -1,7 +1,6 @@
 # retail-sales-dashboard-synthetic-demo
-Retail sales dashboard built on synthetic data to analyze sales trends, top products, category and region-wise performance. Demo project for data analytics and visualization.
 
-An interactive Streamlit dashboard for retail sales analysis, demonstrated on synthetic weekly data for 2022-2027.
+An interactive Streamlit dashboard to analyze sales trends and store and department performance, demonstrated on synthetic weekly data for 2022-2027.
 
 > **Note:** All data in this repository is randomly generated. It is not real sales data. `Predicted_Sales` is simulated and does not come from a trained model, so the accuracy metrics shown are not real model results.
 
@@ -53,5 +52,15 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
+The dashboard opens at `http://localhost:8501`.
+
+On Windows, you can also double-click `RUN_DASHBOARD.bat`.
+
+To regenerate the data:
+
+```bash
 python generate_synthetic_data.py
 ```
+
+**Omkar Gawade**, Data Analyst
+GitHub: [gawadeomkar0516](https://github.com/gawadeomkar0516)
