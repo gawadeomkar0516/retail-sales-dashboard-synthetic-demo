@@ -62,5 +62,5 @@ To regenerate the data:
 python generate_synthetic_data.py
 ```
 
-**Omkar Gawade**, Data Analyst
+**Omkar Gawade**, Data Scientist
 GitHub: [gawadeomkar0516](https://github.com/gawadeomkar0516)
